@@ -5,6 +5,19 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es/1.0.0/).
 
 ---
 
+## [v0.15.0] — 2026-12-07
+
+### Added
+- Edición digital completa en PDF de 15 × 22,5 cm, con 397 páginas físicas. Conserva los folios 1–378, los cinco blancos, la página de título 373, el índice original y las 19 láminas en sus posiciones correspondientes.
+- Marcadores en el PDF para los preliminares, los capítulos, la conclusión y el índice.
+
+### Changed
+- `README.md` y `PROPOSITO.md` documentan la composición aprobada, la verificación del PDF y la lectura completa con cotejo contra las fotografías originales, confirmada por el propietario.
+- `visor/datos/revision.json` conserva la página 378 como última abierta, 366 páginas marcadas como «Revisada» y ninguna observación escrita.
+- Los PDFs de trabajo en `output/pdf/` quedan fuera del historial de Git. El PDF completo se destina a los adjuntos de GitHub Releases.
+
+---
+
 ## [v0.14.2] — 2026-10-08
 
 ### Changed
